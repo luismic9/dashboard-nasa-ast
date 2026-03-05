@@ -1,0 +1,13 @@
+import { vi } from 'vitest'
+
+vi.mock('axios', () => ({
+    default: {
+        get: vi.fn()
+    }
+}))
+
+vi.mock('vue-chartjs', () => ({
+    Bar: { render: () => { } },
+    Scatter: { render: () => { } },
+    Line: { render: () => { } }
+}))
